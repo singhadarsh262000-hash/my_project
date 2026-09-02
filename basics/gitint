@@ -1,0 +1,2 @@
+The git init command creates a new, empty Git repository or reinitializes an existing one.
+Creates .git folder: It generates a hidden .git directory in your current working folder.Stores metadata: This hidden folder contains all necessary internal tracking structures, objects, and configuration files.Starts tracking: Running this command is the absolute first step required before you can begin tracking version history, staging files, or committing changes.

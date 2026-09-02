@@ -1,0 +1,1 @@
+Push MD is a WordPress plugin that treats a WordPress site as a Git remote, letting users clone, edit, commit, and push posts and pages as standard Markdown files while keeping the WordPress database as the source of truth.

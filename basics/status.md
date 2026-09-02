@@ -1,0 +1,1 @@
+A status.md file in a GitHub repository is a custom, markdown-formatted file used by developers to track and display the current status, health, and progress of a project [1, 2].Unlike standardized GitHub files (such as README.md or CONTRIBUTING.md), a status

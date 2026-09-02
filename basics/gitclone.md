@@ -1,0 +1,1 @@
+Purpose: Stores formatted text using simple symbols (like # for headers or ** for bold).Usage: Commonly used for README.md files on GitHub to explain how a project works.Reading: Readable in any standard text editor (Notepad, VS Code) or rendered beautifully on GitHub.
