@@ -1,0 +1,2 @@
+A value.txt file is a plain text file used in programming, scripts, or data logging to store a single variable, configuration setting, or numerical data point.If you meant a DNS TXT record value instead, it is a text string entered into domain
+ name settings to verify ownership or secure email

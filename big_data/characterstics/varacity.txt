@@ -1,0 +1,1 @@
+Veracity in big data refers to the accuracy, trustworthiness, and reliability of the data you collect and analyze

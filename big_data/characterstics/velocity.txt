@@ -1,0 +1,1 @@
+Velocity in big data means the rapid speed at which data is generated, collected, and processed

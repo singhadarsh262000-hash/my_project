@@ -1,0 +1,2 @@
+A volume.txt file is a plain text document named volume with a .txt extension used to store unformatted
+ text data, logs, lists, or storage configurations.

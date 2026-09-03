@@ -1,0 +1,11 @@
+Big data is a term for massive, complex sets of information 
+that traditional computer programs cannot easily store, manage, or 
+analyze.You can learn more about its core characteristics and 
+real-world applications below.
+The Core Characteristics (The Vs)Big data is defined by key traits
+ known as the "Vs":Volume: The sheer size of the data, often ranging
+  from terabytes to exabytes.Velocity: The high speed at
+   which new data is created and arrives.Variety: 
+   The different forms the data takes, such as text, videos, 
+   numbers, or audio.Veracity: How trustworthy and clean the data is
+   .
