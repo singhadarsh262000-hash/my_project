@@ -1,0 +1,1 @@
+semi-structured data is information that lacks a rigid tabular schema like a SQL database, but still contains tags, keys, or markers that organize the data into hierarchies.
